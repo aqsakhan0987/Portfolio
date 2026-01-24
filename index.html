@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aqsa | Professional Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h2 class="logo">AQSA</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Home Section -->
+<section id="home" class="home">
+    <div class="home-content">
+        <h1>Hello, I'm <span>Aqsa</span></h1>
+        <p>A Passionate & Dedicated Individual</p>
+        <button onclick="scrollToSection('contact')">Contact Me</button>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a motivated and responsible individual with a strong sense of empathy,
+        communication, and analytical thinking. I believe in managing time effectively
+        and continuously improving my professional skills.
+    </p>
+</section>
+
+<!-- Skills Section -->
+<section id="skills">
+    <h2>Professional Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill-card">
+            <h3>💙 Empathy & Compassion</h3>
+            <p>Understanding others, emotional intelligence, and supportive behavior.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>🗣 Communication Skills</h3>
+            <p>Clear verbal and written communication in professional environments.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>📊 Research & Analytical Skills</h3>
+            <p>Data analysis, problem-solving, and logical decision-making.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>⏰ Time Management</h3>
+            <p>Efficient planning, prioritization, and meeting deadlines.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Aqsa | Professional Portfolio</p>
+</footer>
+
+</body>
+</html>
+<style>
+   *, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+
+body {
+    background: #325d96;
+    color: #333;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 15%;
+    background: #08a6bb;
+    box-shadow: 0 4px 10px rgba(2, 2, 2, 0.1);
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: #5f3390;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    color: #8eaee6;
+}
+
+/* Home */
+.home {
+    height: 100vh;
+    background: linear-gradient(135deg, #50386a, #648fda);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: rgb(194, 214, 214);
+}
+
+.home h1 {
+    font-size: 5rem;
+}
+
+.home span {
+    color: #f7f2c89a;
+}
+
+.home p {
+    margin: 15px 0;
+    font-size: 1.2rem;
+}
+
+.home button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    background: white;
+    color: #3268c5;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Sections */
+section {
+    padding: 70px 10%;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #05566e;
+    font-size: 2.2rem;
+}
+
+/* About */
+#about p {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+/* Skills */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.skill-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Contact */
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+form input, form textarea {
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #000000;
+}
+
+form button {
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #785d96, #90a0bd);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background: #4a689c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+<script>
+console.log("JavaScript connected successfully");
+
+function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth"
+    });
+}
+</script>
